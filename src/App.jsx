@@ -1,19 +1,52 @@
+
+import Header from "./components/Header";
+import UserCard from "./components/UserCard";
+
+const products = [
+    {
+        id: 1, 
+        name: "serum",
+        price: 10.5,
+        imgae: 'https://i.pinimg.com/736x/13/62/26/13622693f84c97197dfa2e6ba04f4c92.jpg',
+        description: `Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa ab laborum recusandae iusto unde nobis laudantium quo repellendus aut sapiente.`,
+    },
+    {
+        id: 2, 
+        name: "serum",
+        price: 12.5,
+        imgae: 'https://i.pinimg.com/736x/13/62/26/13622693f84c97197dfa2e6ba04f4c92.jpg',
+        description: `Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa ab laborum recusandae iusto unde nobis laudantium quo repellendus aut sapiente.`,
+    },
+    {
+        id: 3, 
+        name: "serum",
+        price: 15.5,
+        imgae: 'https://i.pinimg.com/736x/13/62/26/13622693f84c97197dfa2e6ba04f4c92.jpg',
+        description: `Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa ab laborum recusandae iusto unde nobis laudantium quo repellendus aut sapiente.`,
+    },
+    {
+        id: 4, 
+        name: "serum",
+        price: 20.5,
+        imgae: 'https://i.pinimg.com/736x/13/62/26/13622693f84c97197dfa2e6ba04f4c92.jpg',
+        description: `Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa ab laborum recusandae iusto unde nobis laudantium quo repellendus aut sapiente.`,
+    },
+    {
+        id: 5, 
+        name: "serum",
+        price: 22.5,
+        imgae: 'https://i.pinimg.com/736x/13/62/26/13622693f84c97197dfa2e6ba04f4c92.jpg',
+        description: `Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa ab laborum recusandae iusto unde nobis laudantium quo repellendus aut sapiente.`,
+    },
+];
+
+
 function App() {
-  const name = "chanrith";
-  return (
-    <div>
-      <h1>This is my first React App {name}</h1>
-    </div>
-  );
+    return(
+        <div>
+            <Header />
+        </div>
+    )
 }
 
-export function HeroSection() {
-  return (
-    <div>
-      <h2>Hero Section</h2>
-    </div>
-  );
-}
-
-// Can have only one export default in one file.
 export default App;
