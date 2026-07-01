@@ -1,6 +1,5 @@
 
-import Header from "./components/Header";
-import UserCard from "./components/UserCard";
+import ProductCard from "./components/ProductCard";
 
 const products = [
     {
@@ -43,8 +42,11 @@ const products = [
 
 function App() {
     return(
-        <div>
-            <Header />
+        <div className="h-screen flex items-center justify-center bg-gray-100 gap-3">   
+            <ProductCard />
+            <ProductCard />
+            <ProductCard />
+            <ProductCard />
         </div>
     )
 }
